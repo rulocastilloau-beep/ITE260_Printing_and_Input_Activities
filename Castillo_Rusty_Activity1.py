@@ -1,0 +1,7 @@
+print("===== STUDENT INFORMATION =====")
+print("Name: Castillo Rusty Marc Lhance L.")
+print("Age: 17")
+print("Course: BSIT")
+print("Section: South 10")
+print("Address: San Leonardo Bonifacio St.")
+print("Favorite Hobby: Billiardas")

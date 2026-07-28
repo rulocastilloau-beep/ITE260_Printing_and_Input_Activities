@@ -1,0 +1,12 @@
+name = input("Enter your full name: ")
+age = input("Enter your age: ")
+course = input("Enter your course: ")
+section = input("Enter your section: ")
+favorite_food = input("Enter your favorite food: ")
+
+print("\n===== USER PROFILE =====")
+print("Name:", name)
+print("Age:", age)
+print("Course:", course)
+print("Section:", section)
+print("Favorite Food:", favorite_food)
